@@ -3,7 +3,7 @@
 # Carewell Medical & Wellness Center
 ### **Interactive Client Demo & Prototype**
 
-🌐 **[View Live Demo](https://github.io)**
+🌐 **[View Live Demo]([https://github.io](https://nexionx.github.io/carewell-clinic-demo/))**
 
 *Designed & Developed by **[NexionX](https://github.com)** — Connect. • Secure. • Innovate.*
 
